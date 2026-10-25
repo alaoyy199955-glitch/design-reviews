@@ -7,6 +7,10 @@ on:
       - opened
       - closed
 
+permissions:
+  contents: read
+  issues: write
+
 env:
   ORG: w3ctag
   SOURCE_REPO: design-reviews
